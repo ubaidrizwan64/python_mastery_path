@@ -1,1 +1,1 @@
-# python_mastery_path
+# python_mastery
